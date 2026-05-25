@@ -1,0 +1,6 @@
+{
+  "name": "DentiConnect B2B",
+  "description": "Plataforma SaaS Corporativa de Networking y Gestión Interna para Clínicas y Consultorios Odontológicos con perfiles aislados, geolocalización, chat seguro, feed y reportes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
